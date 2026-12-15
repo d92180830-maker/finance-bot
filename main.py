@@ -64,6 +64,5 @@ async def add(m: types.Message):
     conn.commit()
     await m.answer(f"✅ Записал: {amount} - {category}")
 
-if__name__== "__main__":
-    import asyncio
-    asyncio.run(dp.start_polling(bot))
+import asyncio
+asyncio.run(dp.start_polling(bot))
